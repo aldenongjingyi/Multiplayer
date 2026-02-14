@@ -1,0 +1,203 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: var(--bg-primary);
+  overflow: hidden;
+}
+
+.scoreBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 12px 16px;
+  flex-shrink: 0;
+}
+
+.score {
+  font-size: 2.4rem;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  min-width: 48px;
+  text-align: center;
+  transition: color 0.2s ease;
+}
+
+.myScore {
+  color: var(--accent);
+}
+
+.scoreDivider {
+  font-size: 1.8rem;
+  color: var(--text-secondary);
+  opacity: 0.4;
+}
+
+.canvasWrapper {
+  flex: 1;
+  min-height: 0;
+  padding: 0 16px 16px;
+}
+
+/* Stakes intro cinematic */
+.stakesIntro {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 15, 0.95);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  z-index: 200;
+  animation: stakesIn 0.6s ease-out;
+  transition: opacity 0.5s ease;
+}
+
+.stakesIntroFading {
+  opacity: 0;
+}
+
+@keyframes stakesIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.stakesTitle {
+  font-size: clamp(1.8rem, 6vw, 3rem);
+  font-weight: 900;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  animation: titleSlide 0.8s ease-out;
+}
+
+@keyframes titleSlide {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.stakesCards {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.stakesVs {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+}
+
+.introCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 24px;
+  background: var(--bg-card);
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: 0 0 30px var(--accent-glow);
+  min-width: 140px;
+  animation: cardSlide 0.8s ease-out 0.3s both;
+}
+
+.introCard:first-child {
+  animation-name: cardSlideLeft;
+}
+
+.introCard:last-child {
+  animation-name: cardSlideRight;
+}
+
+@keyframes cardSlideLeft {
+  from {
+    transform: translateX(-60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes cardSlideRight {
+  from {
+    transform: translateX(60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.introCardLogo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}
+
+.introCardLogoFallback {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  background: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #fff;
+}
+
+.introCardName {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.introCardLabel {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-secondary);
+}
+
+.stakesSubtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  animation: subtitleFade 0.6s ease-out 0.8s both;
+}
+
+@keyframes subtitleFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

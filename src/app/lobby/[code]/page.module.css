@@ -1,0 +1,182 @@
+.main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background: var(--bg-primary);
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  text-align: center;
+}
+
+.heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.codeBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px;
+  background: var(--bg-card);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.codeLabel {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.code {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 0.25em;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.code:hover {
+  color: var(--accent-hover);
+}
+
+.codeHint {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.players {
+  display: flex;
+  gap: 12px;
+}
+
+.slot {
+  flex: 1;
+  padding: 20px 16px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color 0.2s ease;
+}
+
+.slotFilled {
+  border-color: var(--accent);
+}
+
+.slotSide {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.slotStatus {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.disconnectMsg {
+  color: var(--danger);
+  font-size: 0.9rem;
+}
+
+.waitingMsg {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.readySubtext {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin-top: -12px;
+}
+
+/* Mode selection */
+.modeButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modeCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 20px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.modeCard:hover {
+  border-color: var(--accent);
+  background: var(--bg-card);
+  box-shadow: 0 0 16px var(--accent-glow);
+  transform: translateY(-2px);
+}
+
+.modeCard:active {
+  transform: translateY(0);
+}
+
+.modeIcon {
+  font-size: 2rem;
+}
+
+.modeName {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.modeDesc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Countdown */
+.countdownContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.countdownNumber {
+  font-size: clamp(5rem, 20vw, 10rem);
+  font-weight: 900;
+  color: var(--accent);
+  animation: countPulse 0.5s ease-out;
+}
+
+@keyframes countPulse {
+  from {
+    transform: scale(1.5);
+    opacity: 0.4;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

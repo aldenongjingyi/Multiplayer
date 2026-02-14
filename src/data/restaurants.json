@@ -1,0 +1,1766 @@
+[
+  {
+    "id": 5841,
+    "name": "4Fingers",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2332.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/4_fingers.jpg"
+  },
+  {
+    "id": 5846,
+    "name": "A Decade",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/ADecade_BkSkTpP.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-08-12_at_14.41.07_f35631ed.jpg"
+  },
+  {
+    "id": 5849,
+    "name": "A&W",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/AW_logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/AW_shopfront.jpeg"
+  },
+  {
+    "id": 5854,
+    "name": "ABC One Cafeteria",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2637.png",
+    "level": "B1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2018-10-16_at_10.46.19_AM.jpeg"
+  },
+  {
+    "id": 5879,
+    "name": "Ah Cheng Laksa",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/689.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Ah_Cheng_Facade.jpg"
+  },
+  {
+    "id": 5899,
+    "name": "Auntie Anne's Pretzel",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/638.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/auntie_annes.jpg"
+  },
+  {
+    "id": 5902,
+    "name": "Ayam Penyet Express",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2923E6F0-9E42-4225-877D-1B6DAD883B10.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Ayam_penyet_shopfront.jpg"
+  },
+  {
+    "id": 5907,
+    "name": "BUNGKUS KAW KAW",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo-04.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/kaw_kaw.jpg"
+  },
+  {
+    "id": 5911,
+    "name": "BananaBro",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Bananabro_logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2022-12-09_at_9.44.48_AM.jpeg"
+  },
+  {
+    "id": 5912,
+    "name": "Bar.B.Q Plaza",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Bar_B_Q_Plaza_Logo_-_Shopee_Bar_B_Q.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-03-14_at_11.03.05_13d3ddf6.jpg"
+  },
+  {
+    "id": 5914,
+    "name": "Baskin Robbins",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/138.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0172.JPG"
+  },
+  {
+    "id": 5917,
+    "name": "Bee Cheng Hiang",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/660.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/BCH_Facade_as_of_060824.jpg"
+  },
+  {
+    "id": 5919,
+    "name": "Beryl's",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Beryls_Logo_-_Iza_Zakhizuin_Zaki.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-12-04_at_11.19.11_6a3ad08e.jpg"
+  },
+  {
+    "id": 5920,
+    "name": "Beutea",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/6AEA3ABC-A9DE-4591-91B4-64968ED3CA0A.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Beutea_Shopfront.jpg"
+  },
+  {
+    "id": 5922,
+    "name": "Black Tap Craft Burgers & Shakes",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/BlackTap-BurgerShakes-logo-Black_PRINT_dM9n2DA.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/BlackTapInterior-05_05271-PhotobyAllIsAmazing.jpg"
+  },
+  {
+    "id": 5925,
+    "name": "Boat Noodle",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2500.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/boat_noodle.jpg"
+  },
+  {
+    "id": 5929,
+    "name": "Boost Juice Bars",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Boost_Logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2026-01-20_at_16.44.23.jpeg"
+  },
+  {
+    "id": 5934,
+    "name": "BreadStory",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Artboard_1BREADSTORY_2_-_breadstory_malaysia.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-05-12_at_15.22.00_811c71e5.jpg"
+  },
+  {
+    "id": 5939,
+    "name": "Burger King",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/BK_Logo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20251104-WA0042.jpg"
+  },
+  {
+    "id": 5942,
+    "name": "Chagee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Chagee_Logo_Square.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Chagee_shopfront.jpg"
+  },
+  {
+    "id": 5943,
+    "name": "CHATEAU DE C.A.F.F.E.I.N.E.E.S",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/caffeinees_square_PPC27H3.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/caffeinees_square_dDXnzsh.jpg"
+  },
+  {
+    "id": 5944,
+    "name": "CHATERAISE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Chateraise.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20211112-WA0020.jpg"
+  },
+  {
+    "id": 5967,
+    "name": "Chicken Claypot House",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/E9B8A1E785B2E4B98BE5AEB6Chicken_Claypot_House_LOGO_PoWbh9H.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Chicken_Claypot_House_square_sv3MmPv.jpg"
+  },
+  {
+    "id": 5972,
+    "name": "Childhood",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Childhood_logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20211104_110326.jpg"
+  },
+  {
+    "id": 5973,
+    "name": "Chizu",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2312.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/69254A12-A111-4435-923E-00D91509A0A7.jpeg"
+  },
+  {
+    "id": 5975,
+    "name": "Auntie Anne's",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/AuntieAnnes_LOGO.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/AuntieAnnes_FACADE_280824.jpg"
+  },
+  {
+    "id": 5978,
+    "name": "City Milk",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2355.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0612.JPG"
+  },
+  {
+    "id": 5995,
+    "name": "Country's Tid Bits & Candies Cottage",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/693.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Countrys_Tid.jpg"
+  },
+  {
+    "id": 6004,
+    "name": "DEKORI",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/DEKORI_logo.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2022-05-29_at_2.24.44_PM.jpeg"
+  },
+  {
+    "id": 6014,
+    "name": "DayOne DayOne",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/DayOne_DayOne.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/D3A5A6B9-03CF-45B7-9F12-B6CB2AF080C7.jpeg"
+  },
+  {
+    "id": 6021,
+    "name": "Din Tai Fung",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/DTF_SRqlLMv.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2018-12-03_at_4.12.58_PM.jpeg"
+  },
+  {
+    "id": 6024,
+    "name": "Dolly Dim Sum",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/DollyDimSum_NjDiMW0.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2018-09-06_at_11.55.13_AM.jpeg"
+  },
+  {
+    "id": 6027,
+    "name": "Dragon-i Peking Duck",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/WhatsApp_Image_2022-11-30_at_4.20.33_PM.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2022-12-05_at_10.35.53_AM.jpeg"
+  },
+  {
+    "id": 6031,
+    "name": "DubuYo",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/692.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/dubuyo.jpg"
+  },
+  {
+    "id": 6032,
+    "name": "Dunkin Donuts",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway_Pyramid_-_Dunkin_D.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Dunkin_Donuts_FACADE.jpg"
+  },
+  {
+    "id": 6100,
+    "name": "Eggette Lab",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2324.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/_62U0077.jpg"
+  },
+  {
+    "id": 6105,
+    "name": "Empire Sushi",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Empire_Sushi_logo_2011.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Empire_Sushi.jpeg"
+  },
+  {
+    "id": 6106,
+    "name": "Esquire Kitchen",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/IMG-20220715-WA0021.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20220715-WA0020.jpg"
+  },
+  {
+    "id": 6112,
+    "name": "FROST N BITES",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Frost_n_Bites_Logo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Frost_n_Bites_shopfront.jpg"
+  },
+  {
+    "id": 6117,
+    "name": "Famous Amos",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/711.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Famous_Amos.jpg"
+  },
+  {
+    "id": 6130,
+    "name": "Formosa",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/233.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/_62U0109.jpg"
+  },
+  {
+    "id": 6133,
+    "name": "Fresh Fruits",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/140.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Fresh_Fruits_FACADE.jpg"
+  },
+  {
+    "id": 6145,
+    "name": "GIGI Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo-01.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_2705.JPG"
+  },
+  {
+    "id": 6148,
+    "name": "GODIVA",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Screenshot_20211214_104709.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_4462_1.jpg"
+  },
+  {
+    "id": 6149,
+    "name": "GORDON RAMSAY BAR & GRILL",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway_City-Gordon_Ramsay_Bar_Grill.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/2025_SRH_Website_Images_Pyramid_Web_GRBG.jpg"
+  },
+  {
+    "id": 6150,
+    "name": "GRAND IMPERIAL RESTAURANT",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Grand_Imperial_square.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Grand_Imperial_square.jpg"
+  },
+  {
+    "id": 6160,
+    "name": "Genki Sushi",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2655.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Genki_Sushi.jpeg"
+  },
+  {
+    "id": 6163,
+    "name": "Giant B Pure Honey",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/109d7e83711b9031fa1182859ae069a4.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20250612-WA0031.jpg"
+  },
+  {
+    "id": 6173,
+    "name": "Gong Cha",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Gong_Cha_bw9SBIi.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-12-23_at_5.11.56_PM.jpeg"
+  },
+  {
+    "id": 6174,
+    "name": "Gordon Ramsay Street Pizza",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Street_Pizza_Logo_1000x1000_-_Stephanie_Yong.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/2025_SRH_Website_Images_Pyramid_Web-GRSP.jpg"
+  },
+  {
+    "id": 6176,
+    "name": "GravyBaby",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/GB_sunway-01.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/35DDA145-B7D8-4DD5-9581-4C436C7F8F8B.jpeg"
+  },
+  {
+    "id": 6184,
+    "name": "HAN BUN SIK",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway_Pyramid-_Han_Bun_Sik1.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-04-11_at_14.17.51_d9f46335.jpg"
+  },
+  {
+    "id": 6187,
+    "name": "HOTPOT KITCHEN",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/HotpotKitchen_Fr6yYZi.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20231001-WA0018.jpg"
+  },
+  {
+    "id": 6191,
+    "name": "Haagen-Dazs",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2113.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/haagen_daz.jpg"
+  },
+  {
+    "id": 6192,
+    "name": "Haidilao Hotpot",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Haidilao_pHuc09A.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/55467786_10157077046743794_7366535293995843584_o.jpg"
+  },
+  {
+    "id": 6195,
+    "name": "Hana Dining + Sake Bar",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Hana_Dining_newsquare.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Hana_Dining_Sake_Bar.jpg"
+  },
+  {
+    "id": 6208,
+    "name": "Hokkaido Baked Cheese Tart",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/200.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0613.JPG"
+  },
+  {
+    "id": 6212,
+    "name": "Hong Kong Kim Gary",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/KG_2025_logo-01_-_Marketing_KG.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-10-09_at_07.50.24_e3137798.jpg"
+  },
+  {
+    "id": 6217,
+    "name": "Hot & Roll",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/653.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-07-09_at_4.37.19_PM.jpeg"
+  },
+  {
+    "id": 6225,
+    "name": "IPPUDO",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Ippudo.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2019-01-08_at_9.18.04_AM.jpeg"
+  },
+  {
+    "id": 6228,
+    "name": "Ichiban Ramen",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Ichiban_Logo_pdf.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Ichiban_Ramen.jpg"
+  },
+  {
+    "id": 6231,
+    "name": "Inside Scoop",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2505.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8866.JPG"
+  },
+  {
+    "id": 6232,
+    "name": "Ipoh Kacang Putih",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2562.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20250612-WA0037.jpg"
+  },
+  {
+    "id": 6239,
+    "name": "JOHNNY’S RESTAURANT",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Johnny.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Johnny_shopfront.jpeg"
+  },
+  {
+    "id": 6240,
+    "name": "JOHOR MINI STEAMBOAT & VILLAGECIOUS",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/johor.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2018-10-23_at_4.08.16_PM.jpeg"
+  },
+  {
+    "id": 6241,
+    "name": "JOLLIBEE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Jolibee.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20220207_185029.jpg"
+  },
+  {
+    "id": 6242,
+    "name": "JUICY",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/JUICY_LOGO-_square.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-06-04_at_14.20.50_cafaafe3.jpg"
+  },
+  {
+    "id": 6255,
+    "name": "Jordan Hong Kong Restaurant",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Jordan_HK_logo_square.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2026-01-23_at_11.21.35_1.jpeg"
+  },
+  {
+    "id": 6256,
+    "name": "Juice Works",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/563.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Juice_Works_FACADE_new.jpg"
+  },
+  {
+    "id": 6258,
+    "name": "K Fry",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway_Pyramid-_K_Fry.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/K_Fry.jpeg"
+  },
+  {
+    "id": 6260,
+    "name": "KFC",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/643.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/kfc.jpg"
+  },
+  {
+    "id": 6262,
+    "name": "KRISPY KREME DOUGHNUTS",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Square_Size_Visual.jpg"
+  },
+  {
+    "id": 6266,
+    "name": "Kebab King",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/143.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0551.JPG"
+  },
+  {
+    "id": 6267,
+    "name": "Kenangan Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Kenangan-Coffee-Mall-Directory-Sunway-Pyramid.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-28_at_12.15.06_b79df03c.jpg"
+  },
+  {
+    "id": 6271,
+    "name": "Koi The",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Koi_New_Logo_2024.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-07-03_at_10.20.52_AM.jpeg"
+  },
+  {
+    "id": 6272,
+    "name": "Koong Woh Tong",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/605.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8840.JPG"
+  },
+  {
+    "id": 6279,
+    "name": "LAVENDER",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway_-_Pyramid_-_Lavender.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_20211025_113050.jpg"
+  },
+  {
+    "id": 6295,
+    "name": "Legend of Tea",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/548.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-12-20_at_3.25.46_PM.jpeg"
+  },
+  {
+    "id": 6301,
+    "name": "Linkway Café",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Linkway_Cafe_Logo_2022_FINAL-01.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/2025_SRH_Website_Images_Pyramid_Web_Linkway.jpg"
+  },
+  {
+    "id": 6307,
+    "name": "Loong Kee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/672.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/loong_kee.jpg"
+  },
+  {
+    "id": 6317,
+    "name": "MAHNAZ FOOD",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Mahnaz_square.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20211103_203957.jpg"
+  },
+  {
+    "id": 6319,
+    "name": "MBG Fresh Fruits Shop",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/697.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2026-01-02_at_3.35.08_PM.jpeg"
+  },
+  {
+    "id": 6322,
+    "name": "MIX STORE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190049.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/1000189536.jpg"
+  },
+  {
+    "id": 6331,
+    "name": "Madam Kwan's",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Madam_Kwan_logo_square_phogyne_IzHnqy3.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Madam_Kwan_6dViWz1.jpeg"
+  },
+  {
+    "id": 6333,
+    "name": "Maisen Tonkatsu",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/logo_MAiSEN_1.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-09-15_at_4.07.34_PM.jpeg"
+  },
+  {
+    "id": 6337,
+    "name": "Mantra Indian Cuisine",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/359_U86ILro.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Mantra_U17Jap9.jpg"
+  },
+  {
+    "id": 6342,
+    "name": "McDonald's",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/McD_GoldenArches_1235_RGB.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/mcd.jpg"
+  },
+  {
+    "id": 6343,
+    "name": "McDonald's Kiosk",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/McD_GoldenArches_1235_RGB_hoYL6gf.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0159.JPG"
+  },
+  {
+    "id": 6348,
+    "name": "Miga",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Miga_logo_square_mTVtd18.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_4457.jpg"
+  },
+  {
+    "id": 6353,
+    "name": "Mixue",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/mixue_logo_640x640px-01.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-10-25_at_15.28.25_0c8b752a.jpg"
+  },
+  {
+    "id": 6361,
+    "name": "Mr. Dakgalbi",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2376.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8872.JPG"
+  },
+  {
+    "id": 6362,
+    "name": "Seremban Kee Mei Siew Pow",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/284.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2026-02-06_at_13.35.07.jpeg"
+  },
+  {
+    "id": 6363,
+    "name": "Mr. Tuk Tuk",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/731.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/mr_tuk_tuk.jpg"
+  },
+  {
+    "id": 6371,
+    "name": "NANYANG CAFE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Nanyang_Logo_4.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20211202_102205_com.android.gallery3d.jpg"
+  },
+  {
+    "id": 6372,
+    "name": "Nadeje",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/313.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-08-02_at_12.00.06_b7f702d3.jpg"
+  },
+  {
+    "id": 6377,
+    "name": "Nando's",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/659.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/chrome_image_26_Apr_2022_10_54_22_GMT08_00.jpg"
+  },
+  {
+    "id": 6380,
+    "name": "Nespresso",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Nespresso_Monogram_2021_RGB_White_on_Black.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-10-04_at_11.21.24_b638b92b.jpg"
+  },
+  {
+    "id": 6395,
+    "name": "Old Nanyang Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Old_Nanyang_logo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/old_nanyang_shopfront.jpg"
+  },
+  {
+    "id": 6396,
+    "name": "Ole-Ole Bali",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/414.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2019-05-15_at_9.22.21_AM.jpeg"
+  },
+  {
+    "id": 6411,
+    "name": "Oriental Kopi",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/OrientalKopi_logo_640x640px.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Oriental_Kopi_Shopfront.jpg"
+  },
+  {
+    "id": 6412,
+    "name": "Oriental Sun",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/58CCD333-9744-4D0A-A305-E5E82DE48EAA.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/80548E3A-9BF0-4ACA-84CB-08CBAB881361.jpeg"
+  },
+  {
+    "id": 6417,
+    "name": "POISON APPLE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/poison_apple_logo-01.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Poison-Apple-outlet.jpg"
+  },
+  {
+    "id": 6428,
+    "name": "PENANG CHENDUL",
+    "logo": "",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/penang.jpg"
+  },
+  {
+    "id": 6435,
+    "name": "Pizza Hut",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/644.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/pizza_hut.jpg"
+  },
+  {
+    "id": 6439,
+    "name": "Pommes Frites",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/245.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0702.JPG"
+  },
+  {
+    "id": 6444,
+    "name": "Potato Corner",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/_POTCOR_Logo_FA_Primary_TM_Logo_Stacked__Mascot_LY1rRZI.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-11-20_at_11.10.29_AM.jpeg"
+  },
+  {
+    "id": 6450,
+    "name": "Pure Cookies",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2566.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG-20250612-WA0034.jpg"
+  },
+  {
+    "id": 6451,
+    "name": "Putien",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/495.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-05-31_at_5.01.16_PM.jpeg"
+  },
+  {
+    "id": 6458,
+    "name": "ROYCE'",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway-Pyramid-Website-logo-512x512px.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Sunway_Pyramid_Website__640X640.jpg"
+  },
+  {
+    "id": 6459,
+    "name": "Rakuzen",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Picture1.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/DSC08916.JPG"
+  },
+  {
+    "id": 6473,
+    "name": "SHABU-YO",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Shabu-yo_.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-01_at_09.41.15_f9e46496.jpg"
+  },
+  {
+    "id": 6479,
+    "name": "STUFF’D",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/IMG_20220505_122726.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/STUFFD_Facade_-_Updated_200624.jpg"
+  },
+  {
+    "id": 6485,
+    "name": "Sakae Sushi",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Brand_Logo.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-10-17_at_1.57.49_PM.jpeg"
+  },
+  {
+    "id": 6496,
+    "name": "Secret Recipe",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/651.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/secret_recipe_m9XDJts.jpg"
+  },
+  {
+    "id": 6501,
+    "name": "Seoul Garden",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2182.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-11-14_at_11.18.29_AM.jpeg"
+  },
+  {
+    "id": 6505,
+    "name": "Shihlin Taiwan Street Foods",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/211.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-11-26_at_15.10.38_2d82c9d9.jpg"
+  },
+  {
+    "id": 6511,
+    "name": "Sisters Crispy Popiah",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/633.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/crispy_popiah.jpg"
+  },
+  {
+    "id": 6515,
+    "name": "Snowflake",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Snowflake_Brand_Logo_1000px_x_1000px_-_Hor_Jeann_Snowflake.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/snowflake.jpg"
+  },
+  {
+    "id": 6526,
+    "name": "Starbucks Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2020_Starbucks_Logo_Lockup.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Starbucks_Clio.jpg"
+  },
+  {
+    "id": 6531,
+    "name": "Subway",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Subway_Logo_Square.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Subway_Shopfront.jpg"
+  },
+  {
+    "id": 6532,
+    "name": "Sukiya",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sukiya_Logo_pdf.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Sukiya_FftTL9B.jpg"
+  },
+  {
+    "id": 6545,
+    "name": "Supamala Hotpot",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/15DA5AB9-A83F-4192-BDFA-FE046BA1A91F.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-08-30_at_12.39.33_PM.jpeg"
+  },
+  {
+    "id": 6548,
+    "name": "Sushi Jiro",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2381.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Jiro1.jpeg"
+  },
+  {
+    "id": 6550,
+    "name": "Sushi Zanmai",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/422.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20211229_173438.jpg"
+  },
+  {
+    "id": 6558,
+    "name": "TACOBELL",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/4641AE5C-AB50-4250-A8C9-6B8E833C8632.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20220222_112516.jpg"
+  },
+  {
+    "id": 6559,
+    "name": "TAIWAN SPICY NOODLE HOUSE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2300.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8577.jpeg"
+  },
+  {
+    "id": 6563,
+    "name": "TGV Cinemas (Kiosk)",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/97392C09-F0F5-4382-A54A-F8D82C5C79D0.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/AC9BB89C-0A81-460D-B7D9-1C59C5E0A506.jpeg"
+  },
+  {
+    "id": 6564,
+    "name": "THE CHAMBER",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/The_Chamber-Logo-Final_BLK-The_Chamber.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/chrome_image_26_Apr_2022_10_09_53_GMT08_00.jpg"
+  },
+  {
+    "id": 6566,
+    "name": "THE OWLS CAFE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/The_Owls_Cafe.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-08_at_11.40.55_96bbcf66.jpg"
+  },
+  {
+    "id": 6570,
+    "name": "TONKATSU BY MA MAISON",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Ma_Maison_by_Tonkatsu_Logo_Hi-res.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20211202_163145.jpg"
+  },
+  {
+    "id": 6573,
+    "name": "Tea Garden",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Tea_Garden_Logo_JPG.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2022-09-27_at_10.30.15_AM_1.jpeg"
+  },
+  {
+    "id": 6574,
+    "name": "Tealive Plus",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Tealive_Plus_Logo-02_1.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-25_at_10.37.42_c93c0f34.jpg"
+  },
+  {
+    "id": 6575,
+    "name": "Texas Chicken",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway-Pyramid-Texas-Chicken-Logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-01-15_at_11.24.38_AM.jpeg"
+  },
+  {
+    "id": 6577,
+    "name": "Thai Thai",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/337.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-06-12_at_11.27.02_04fdbcdf.jpg"
+  },
+  {
+    "id": 6581,
+    "name": "The Boring Coco",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_640px_x_640px.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/BAD9683E-04CB-41F4-BA72-478E6E2433CC.jpeg"
+  },
+  {
+    "id": 6582,
+    "name": "The Brew House",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_SeNSuFu.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/The_Brew_House.jpeg"
+  },
+  {
+    "id": 6583,
+    "name": "The Chicken Rice Shop",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/696.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-10-30_at_11.58.30_AM_1.jpeg"
+  },
+  {
+    "id": 6584,
+    "name": "The Coffee Bean & Tea Leaf",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/411.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/TCBATL.jpg"
+  },
+  {
+    "id": 6591,
+    "name": "The Walking Hotpot",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/The_Walking_Hotpot.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-05-31_at_5.01.55_PM.jpeg"
+  },
+  {
+    "id": 6618,
+    "name": "VILLAGE ROAST DUCK",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/356.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-12-12_at_16.53.04_dc8218c6.jpg"
+  },
+  {
+    "id": 6625,
+    "name": "Velife Snack Bar",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Velife_Snack_Bar.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Velife_Snack_Bar.jpeg"
+  },
+  {
+    "id": 6629,
+    "name": "WOK HEY",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/WH_Round_Logo_white640x640px.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20220119_143742.jpg"
+  },
+  {
+    "id": 6631,
+    "name": "Waffuru",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Waffuru_Logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Waffuru.jpg"
+  },
+  {
+    "id": 6632,
+    "name": "Wagyu More",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Wagyu_More_-_Logo_JPEG.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WM_Sunway_Pyramid_Entrance_Image.jpg"
+  },
+  {
+    "id": 6642,
+    "name": "Wong Kok Char Chan Teng",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/136.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0566.JPG"
+  },
+  {
+    "id": 6647,
+    "name": "YAMAGUCHI FISH MARKET",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/yamaguchi_logo_square.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-08_at_11.44.50_dd17151b.jpg"
+  },
+  {
+    "id": 6648,
+    "name": "YEAST",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Yeast.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Screenshot_20211126_114744.jpg"
+  },
+  {
+    "id": 6649,
+    "name": "YOLÉ",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/yole_-_logo_wnW3h2U.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Yole_Sunway_Pyramid_01.jpg"
+  },
+  {
+    "id": 6654,
+    "name": "Yi Poh",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Yi_Poh_logo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Yi_Poh_shopfront_9KkSwKE.jpeg"
+  },
+  {
+    "id": 6660,
+    "name": "Zaitoun",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Zaitoun_Logo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_4520.jpg"
+  },
+  {
+    "id": 6662,
+    "name": "Zen House Japanese Vegetarian Restaurant",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Zen_House_Logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Zen_House_-_Official_Store_Front.jpg"
+  },
+  {
+    "id": 6666,
+    "name": "Zok Noodle House",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/ZokNoodle_rL2cMfR.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2018-10-15_at_10.10.11_AM.jpeg"
+  },
+  {
+    "id": 6667,
+    "name": "ZUS Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/zus_coffee_square_Jr4Dtln.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/zus_coffee_outlet.jpg"
+  },
+  {
+    "id": 6670,
+    "name": "Chili's",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sunway_Pyramid-Chilis.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/chilis.jpeg"
+  },
+  {
+    "id": 6671,
+    "name": "dipndip",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2328.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/dip_n_dip.jpg"
+  },
+  {
+    "id": 6673,
+    "name": "llao llao",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2467.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0585.JPG"
+  },
+  {
+    "id": 6674,
+    "name": "myEureka Snack Bar",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/My_Eureka.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_0154.JPG"
+  },
+  {
+    "id": 6675,
+    "name": "Ăn Viet",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/202307_AnViet_Logo_for_Sunway_Directory_09wzZeN.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_4325.jpg"
+  },
+  {
+    "id": 7857,
+    "name": "Laem Charoen Thai Seafood",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Laem_Charoen_Thai_Seafood_Sunway_Pyramid_-_Dragon_I.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-12-15_at_5.12.44_PM.jpg"
+  },
+  {
+    "id": 7863,
+    "name": "Tai Er",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_jLC52XB.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2023-12-29_at_14.34.50_aac32c52.jpg"
+  },
+  {
+    "id": 7880,
+    "name": "Rocku Yakiniku",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/2023_ROCKU_logo_1000x1000-04_-_Chuckie_Tan.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-01-12_at_11.11.10_AM.jpeg"
+  },
+  {
+    "id": 7895,
+    "name": "Manuka",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/manukalogo-whitebackground_-_Kenny_Too.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-01-23_at_11.51.38_AM.jpeg"
+  },
+  {
+    "id": 8017,
+    "name": "HEYTEA",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/heytea.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-06-20_at_10.59.30_AM.jpeg"
+  },
+  {
+    "id": 8046,
+    "name": "BIBI'S POPIAH",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/BIBIs_Popiah.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/39062842-CF0D-4DB9-AAE3-4B71B23F7A24.jpeg"
+  },
+  {
+    "id": 8103,
+    "name": "CHAGEE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Chagee_Logo_Square_i8axr5R.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Chagee_01.jpg"
+  },
+  {
+    "id": 8108,
+    "name": "Palsaik Korean BBQ",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Palsaik_LOGO.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Palsaik_FACADE.jpg"
+  },
+  {
+    "id": 8124,
+    "name": "nononsense coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/316614021_203275592091251_819289276284345849_n1.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/337319616_3360143704251687_4261489345263260925_n.jpg"
+  },
+  {
+    "id": 8125,
+    "name": "Sunway Lagoon Kedai Runcit",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Kedai_Runcit_LOGO.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_7758.JPG"
+  },
+  {
+    "id": 8135,
+    "name": "Simple Life Healthy (Vegetarian)",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Simple-Life-New-Logo2_-_AMBER_ONG.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-11-08_at_17.04.02_c60eee20.jpg"
+  },
+  {
+    "id": 8139,
+    "name": "HWC Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/WhatsApp_Image_2024-10-29_at_09.10.32_-_Hamann_Tan_Heng_Boon.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8874.JPG"
+  },
+  {
+    "id": 8140,
+    "name": "Playmade",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/PlayMade-Round-high-res_-_Pei_Chee_Neoh.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Playmade.jpg"
+  },
+  {
+    "id": 8141,
+    "name": "Mr Bean",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/mr_bean_logo_malaysia_horizontal_-_siea_wt.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8869.JPG"
+  },
+  {
+    "id": 8142,
+    "name": "Mamie's Yogurt",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190023.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Mamies_Yogurt.jpg"
+  },
+  {
+    "id": 8143,
+    "name": "Chatramue",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190032.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/1000189695.jpg"
+  },
+  {
+    "id": 8145,
+    "name": "VCR",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/VCR_PRyamid_-_Fernandez_Glarnie_Ak_Augustine.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8985.JPG"
+  },
+  {
+    "id": 8150,
+    "name": "Tim Hortons",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Tim_Horton_Logo.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/tim_hortons.jpg"
+  },
+  {
+    "id": 8151,
+    "name": "108 Matcha Saro",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/108_matcha.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/MatchaSARO_FACADE.jpg"
+  },
+  {
+    "id": 8152,
+    "name": "Souper Tang",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/SouperTangLOGO.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_9148.JPG"
+  },
+  {
+    "id": 8156,
+    "name": "Whisk",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/whisk.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Whisk.jpg"
+  },
+  {
+    "id": 8161,
+    "name": "Oga Tea & Dining",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/OGA_-_SUNWAY_PYRAMID_LOGO_-_Roki_Group.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8852.JPG"
+  },
+  {
+    "id": 8162,
+    "name": "Dandy",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Untitled_design_26_-_Ariana_Dandy.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Dandy.jpg"
+  },
+  {
+    "id": 8163,
+    "name": "TANYU 探鱼",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/TANYU_Logo_EN_1-01_1_-_Lee_Wen_Xin.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/1000194166.jpg"
+  },
+  {
+    "id": 8164,
+    "name": "DIN",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Instagram_Profile_-_Neil_Ng.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/1000000045.jpg"
+  },
+  {
+    "id": 8165,
+    "name": "Hou Duck",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/HOU_DUCK_LOGO_WITH_FRAME_FOR_SUNWAY_-_Hou_duck.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/1000000052.jpg"
+  },
+  {
+    "id": 8166,
+    "name": "Ramen Bankara",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190048.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8830.JPG"
+  },
+  {
+    "id": 8167,
+    "name": "Torii Teppanyaki",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Torii_Teppanyaki_Logo_1000px_-_Victor_Tan.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8831.JPG"
+  },
+  {
+    "id": 8168,
+    "name": "Redcup",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190050.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/1000189534.jpg"
+  },
+  {
+    "id": 8169,
+    "name": "Pineyard",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190024.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8835.JPG"
+  },
+  {
+    "id": 8170,
+    "name": "Swich Café",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/IMG_9469_-_Swich_Cafe.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8833.JPG"
+  },
+  {
+    "id": 8171,
+    "name": "ChaPanda",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Artboard_1-100_-_Windsley_Hoi_Kit.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/chapanda_Jktr54J.jpg"
+  },
+  {
+    "id": 8172,
+    "name": "Kedai Kopi Malaya",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190051.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8827.JPG"
+  },
+  {
+    "id": 8173,
+    "name": "Ben'S Cookies",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/bens_logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Bens_Cookies_OASIS_FACADE.jpg"
+  },
+  {
+    "id": 8174,
+    "name": "Cinnabon",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/CINNABON_LOGO.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Cinnabon_OASIS_FACADE.jpg"
+  },
+  {
+    "id": 8175,
+    "name": "Gula Petite By Gula Cakery",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/GCP_KLCC-02_Black_-_Nik_Ammar_Fawwaz.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8814.JPG"
+  },
+  {
+    "id": 8176,
+    "name": "Rollti®",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/NEW_Rollti_LOGO.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8813.JPG"
+  },
+  {
+    "id": 8177,
+    "name": "YGF Malatang",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/images_1_2TZ73tC.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/YGF.jpg"
+  },
+  {
+    "id": 8178,
+    "name": "KakatooGo",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/20230628_Kakatoo_AllLogo_NewTagline_-_GO_KKT.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/kakatoo_FACADE.jpg"
+  },
+  {
+    "id": 8179,
+    "name": "Lung Ngen Claypot Coffee",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_2_-_Ei_Kei.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/LUNG_NGEN.jpg"
+  },
+  {
+    "id": 8181,
+    "name": "Komugi",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000190052.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8836.JPG"
+  },
+  {
+    "id": 8186,
+    "name": "Chez Choux",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Brand_Logo_-_Ken_Ken_Goh.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/a5a770fd-6197-4ccb-87ba-292b3d2b6385.jpeg"
+  },
+  {
+    "id": 8188,
+    "name": "BEBEK GORENG PAK NDUT",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Bebek_Goreng_LOGO.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Bebek_Goreng_FACADE.jpg"
+  },
+  {
+    "id": 8189,
+    "name": "One Bowl Lamian Noodles Lanzhou China",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Semangkuk_LOGO.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Semangkuk_FACADE.jpg"
+  },
+  {
+    "id": 8209,
+    "name": "The Coffee Bean & Tea Leaf",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/cbtl_logo.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_8844.JPG"
+  },
+  {
+    "id": 8210,
+    "name": "TGI Fridays™",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/TGIF_SP_Now_Open_1000x1000_Logo-Square_-_Jude_Pasion.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/tgif.jpg"
+  },
+  {
+    "id": 8213,
+    "name": "Bread History",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Brand_Logo_1000x1000px_-_Siew_Wee_Koh.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/bread_history_new.jpg"
+  },
+  {
+    "id": 8220,
+    "name": "Yakiniku Kuro",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/YK_LOGO.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Yakiniku_Kuro_FACADE.jpg"
+  },
+  {
+    "id": 8234,
+    "name": "Paris Baguette",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/PB_LOGOS.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Paris_Baguette.jpg"
+  },
+  {
+    "id": 8247,
+    "name": "The Elixir Kombucha",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/The_Elixir_Kombucha_White_-_Jarrel_Yeo_page-0001.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Kombucha.jpg"
+  },
+  {
+    "id": 8248,
+    "name": "Baskin Robbins",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/LOGO_-_Felicia_Wong.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/BR.jpg"
+  },
+  {
+    "id": 8253,
+    "name": "AUNTEA JENNY",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Auntea_Jenny.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Auntea_FACADE.jpg"
+  },
+  {
+    "id": 8256,
+    "name": "Lizzie Café & Bakery",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Lizzie_Logo-02_-_Qloe_Goh.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2024-12-16_at_10.43.34_1f2b08fe.jpg"
+  },
+  {
+    "id": 8264,
+    "name": "Shake Shack",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Shake-Shack-Emblem.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/shake.jpg"
+  },
+  {
+    "id": 8268,
+    "name": "Batter Bing 不二卷煎饼果子",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/WhatsApp_Image_2024-12-31_at_15._-_Chia_Yi_Zheng.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/PHOTO-2024-12-21-12-05-47.jpeg"
+  },
+  {
+    "id": 8269,
+    "name": "KWAN KEE STORE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Kwan_kee_logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/Kwan_kee_shopfront.jpg"
+  },
+  {
+    "id": 8292,
+    "name": "BESTORE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/images_bes.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/bestore.jpg"
+  },
+  {
+    "id": 8294,
+    "name": "being Juice",
+    "logo": "",
+    "level": "",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-01-14_at_17.00.21_f3544d96.jpg"
+  },
+  {
+    "id": 8297,
+    "name": "LUCKIN COFFEE",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/luckin_logo___1080_x_1080_px_Logo.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-01-24_at_11.09.56_3334b3e5.jpg"
+  },
+  {
+    "id": 8301,
+    "name": "ZUS Signature",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/ZUS-Signature-logo_Mall-New_-_Izudin_Zulkepli.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/zus.jpg"
+  },
+  {
+    "id": 8302,
+    "name": "The Coach Coffeeshop",
+    "logo": "",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/coach.jpg"
+  },
+  {
+    "id": 8304,
+    "name": "NewJuice",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_For_Sunway_Praymid-02_-_Liyana_Sobri.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/newjuice_1.jpg"
+  },
+  {
+    "id": 8305,
+    "name": "HeLo Moo!",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_For_Sunway_Praymid-01_-_Liyana_Sobri.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/helomoo.jpg"
+  },
+  {
+    "id": 8323,
+    "name": "LEEKOR LEEKOR",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Leekor_Leekor_LOGO_FA-01_-_Go_Loo.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-03-30_at_14.15.29_7a612e4b.jpg"
+  },
+  {
+    "id": 8324,
+    "name": "NONG GENG JI HUNAN CUISINE 农耕记湖南菜",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/WhatsApp_Image_2025-09-25_at_11.59.21_5f59d468.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/NGJ_Facade.jpg"
+  },
+  {
+    "id": 8348,
+    "name": "KIND KONES",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/The_Link_Vertical_2160x3840-04_1.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-04-21_at_14.45.22_1d6a3a66.jpg"
+  },
+  {
+    "id": 8374,
+    "name": "THE FOUNDERS BAKERY",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/images_nInR4ch.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-04-25_at_09.44.52_b8ae1dcd.jpg"
+  },
+  {
+    "id": 8402,
+    "name": "HAN PO CHA",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/WhatsApp_Image_2025-05-22_at_12.18.24_5d3bf6a8.png",
+    "level": "F",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-05-06_at_11.22.57_34566cf2.jpg"
+  },
+  {
+    "id": 8423,
+    "name": "TOUS les JOURS",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Untitled_design_-_Emelia_Leong.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-05-23_at_17.37.27_082af662.jpg"
+  },
+  {
+    "id": 8426,
+    "name": "Dookki",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Screenshot_2025-05-26_094913.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-05-26_at_14.44.35_04c7dab9.jpg"
+  },
+  {
+    "id": 8427,
+    "name": "Sparkora BBQ",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/logo_-_quennie_wong.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-06-10_at_10.39.49_93f6e1fb.jpg"
+  },
+  {
+    "id": 8442,
+    "name": "Come True Cafe",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_0_-_cherry_Lin_1.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-06-16_at_12.22.01_70816e35.jpg"
+  },
+  {
+    "id": 8444,
+    "name": "KAI Japanese Dining & Buffet",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/%E6%B5%B7Kai_Logo_Outline-01.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-04_at_15.19.21_3fc5bd0b.jpg"
+  },
+  {
+    "id": 8445,
+    "name": "Aftermeal",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/SunwayMarketing-01_-_Pei_Chin_Ong.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/7d5232ef-feb6-4341-9dfc-9ff4f28b5ba9_YQ2F9XG.jpeg"
+  },
+  {
+    "id": 8446,
+    "name": "Seminyak by Warung Eropa",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/1000X1000_PX__Sunway_App_-_golden_Tanalin.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-06-16_at_12.22.00_b7d56dc3.jpg"
+  },
+  {
+    "id": 8447,
+    "name": "CILI KAMPUNG",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/CK-logo-1000px_-_Ammelia_Jion.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-08-15_at_13.47.27_002c48a4.jpg"
+  },
+  {
+    "id": 8452,
+    "name": "JP & CO Cafe",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Untitled_design_-_Honor_Food.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-01_at_09.29.26_2e61cc65.jpg"
+  },
+  {
+    "id": 8463,
+    "name": "Le Bourne Chocolate Salon",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Le-Bourne-Logo-JPG.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_3100.jpeg"
+  },
+  {
+    "id": 8467,
+    "name": "Verrona Hills",
+    "logo": "",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-07-25_at_10.37.11_99550b4f.jpg"
+  },
+  {
+    "id": 8471,
+    "name": "FOUR BEANS SOY DESSERTS",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Four_Beans_Profile_Photo_-12_-_Ehann_Teng.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_3297.jpeg"
+  },
+  {
+    "id": 8473,
+    "name": "TamJai Mixian",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/TJ_Square_-_SP_-_Vinky_Yiing_1.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-08-08_at_16.21.37_b8fdb71e.jpg"
+  },
+  {
+    "id": 8475,
+    "name": "Wok Man",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/wokman_logo.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-08-01_at_16.12.02_7ba1c887.jpg"
+  },
+  {
+    "id": 8592,
+    "name": "Manjoe Taiwanese Dumplings Restaurant",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Manjoe-Logo_-_Manjoe_FB.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-08-22_at_11.53.00_e7784cd6.jpg"
+  },
+  {
+    "id": 8593,
+    "name": "Park’s Bagels",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/dzj7-logo.png",
+    "level": "LG2",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_4032.jpeg"
+  },
+  {
+    "id": 8595,
+    "name": "POKOK",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Logo_Pokok_Black-01.jpg_-_BH_Marketing.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-09-04_at_13.58.16_50c9aeb2.jpg"
+  },
+  {
+    "id": 8607,
+    "name": "TICCO",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Ticco_Logo_-_YuenTheng.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_4829.jpeg"
+  },
+  {
+    "id": 8624,
+    "name": "KUMO KUMO",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/KumoLogo_1000x1000_-_kumo_kumomy.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-10-31_at_12.16.29_145752c9.jpg"
+  },
+  {
+    "id": 8668,
+    "name": "Andaman Seafood",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Untitled_design_12.png",
+    "level": "",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2025-11-11_at_12.34.56_0867b9dc.jpg"
+  },
+  {
+    "id": 8802,
+    "name": "绿茶餐厅 LONGJING",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/%E7%BB%BF%E8%8C%B6%E9%A4%90%E5%8E%85LOGO_-_Green_Tea.png",
+    "level": "LG1",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/IMG_6299.jpeg"
+  },
+  {
+    "id": 8812,
+    "name": "Sushi King",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/Sushi_King_picture_3AEMY6x.png",
+    "level": "",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/facede_sushisking.jpeg"
+  },
+  {
+    "id": 8841,
+    "name": "SUNWAY LAGOON MART",
+    "logo": "",
+    "level": "",
+    "image": ""
+  },
+  {
+    "id": 8859,
+    "name": "RICH KOPITIAM",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/logo_1000x1000_px__-_sylvia_siew.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2026-01-22_at_09.25.51.jpeg"
+  },
+  {
+    "id": 8876,
+    "name": "FEI FEI CRAB",
+    "logo": "https://sunwaymalls.indoorcms.com/media/mall/location/logos/FFC_logo_-_Kelly_Choong.png",
+    "level": "G",
+    "image": "https://sunwaymalls.indoorcms.com/media/mall/location/images/WhatsApp_Image_2026-02-05_at_10.13.37.jpeg"
+  },
+  {
+    "id": 8877,
+    "name": "CHUCHAT",
+    "logo": "",
+    "level": "",
+    "image": ""
+  }
+]
